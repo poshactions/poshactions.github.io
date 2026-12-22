@@ -8,11 +8,11 @@ const appBoxCatalog = {
   ],
   categories: [
     {
-      id: "banks", name: "Банки", description: "Банковские приложения и платежи",
+      id: "banks", name: "Банки",
       icon: "bank", tone: "mint",
       apps: [
-        { id: "sberbank", name: "СберБанк", tone: "mint", aliases: "сбер сбербанк онлайн sberbank", description: "Мобильный банк СберБанк Онлайн.", url: "tg://resolve?domain=appboxbot&start=256" },
-        { id: "t-bank", name: "Т-Банк", tone: "yellow", aliases: "тинькофф tinkoff tbank тбанк", description: "Мобильный банк для карт, счетов и переводов.", url: "tg://resolve?domain=appboxbot&start=285" },
+        { id: "sberbank", name: "СберБанк", tone: "mint", aliases: "сбер сбербанк онлайн sberbank", url: "tg://resolve?domain=appboxbot&start=256" },
+        { id: "t-bank", name: "Т-Банк", tone: "yellow", aliases: "тинькофф tinkoff tbank тбанк", url: "tg://resolve?domain=appboxbot&start=285" },
         { id: "alfa-bank", name: "Альфа-Банк", tone: "red", aliases: "альфа alfabank", url: "tg://resolve?domain=appboxbot&start=275" },
         { id: "vtb", name: "ВТБ Онлайн", tone: "blue", aliases: "втб банк vtb", url: "tg://resolve?domain=appboxbot&start=838" },
         { id: "yandex-pay", name: "Яндекс Пэй", tone: "orange", aliases: "yandex pay пей", url: "tg://resolve?domain=appboxbot&start=852" },
@@ -26,13 +26,13 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "apps", name: "Приложения", description: "Сервисы, видео и инструменты",
+      id: "apps", name: "Приложения",
       icon: "apps", tone: "blue",
       apps: [
-        { id: "avito", name: "Авито", tone: "sky", aliases: "avito", description: "Объявления о товарах и услугах.", url: "tg://resolve?domain=appboxbot&start=543" },
-        { id: "rave", name: "Rave", tone: "violet", description: "Сервис для совместного просмотра видео.", url: "tg://resolve?domain=appboxbot&start=756" },
-        { id: "vk-video", name: "VK Видео", tone: "red", aliases: "вк видео", description: "Видео, шоу, фильмы и прямые эфиры.", url: "tg://resolve?domain=appboxbot&start=830" },
-        { id: "tiktok", name: "TikTok BH+", tone: "ink", aliases: "тик ток тикток", description: "Короткие видео и прямые эфиры.", url: "tg://resolve?domain=appboxbot&start=232" },
+        { id: "avito", name: "Авито", tone: "sky", aliases: "avito", url: "tg://resolve?domain=appboxbot&start=543" },
+        { id: "rave", name: "Rave", tone: "violet", url: "tg://resolve?domain=appboxbot&start=756" },
+        { id: "vk-video", name: "VK Видео", tone: "red", aliases: "вк видео", url: "tg://resolve?domain=appboxbot&start=830" },
+        { id: "tiktok", name: "TikTok BH+", tone: "ink", aliases: "тик ток тикток", url: "tg://resolve?domain=appboxbot&start=232" },
         { id: "youla", name: "Юла", tone: "violet", aliases: "youla", url: "tg://resolve?domain=appboxbot&start=836" },
         { id: "alpinequest", name: "AlpineQuest", aliases: "alpine quest", url: "tg://resolve?domain=appboxbot&start=862" },
         { id: "happ", name: "Happ — Proxy Utility", url: "tg://resolve?domain=appboxbot&start=859" },
@@ -67,13 +67,13 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "games", name: "Игры", description: "Аркады, стратегии и приключения",
+      id: "games", name: "Игры",
       icon: "game", tone: "violet",
       apps: [
-        { id: "brawl-stars", name: "Brawl Stars", tone: "yellow", aliases: "бравл старс бравл", description: "Командные матчи и короткие игровые режимы от Supercell.", url: "tg://resolve?domain=appboxbot&start=337" },
+        { id: "brawl-stars", name: "Brawl Stars", tone: "yellow", aliases: "бравл старс бравл", url: "tg://resolve?domain=appboxbot&start=337" },
         { id: "clash-royale", name: "Clash Royale", tone: "blue", aliases: "клеш рояль клэш рояль", url: "tg://resolve?domain=appboxbot&start=336" },
         { id: "clash-of-clans", name: "Clash of Clans", tone: "orange", aliases: "клэш оф кланс клеш оф кланс", url: "tg://resolve?domain=appboxbot&start=334" },
-        { id: "minecraft", name: "Minecraft", tone: "lime", aliases: "майнкрафт", description: "Строительство, исследование и выживание в мире Minecraft.", url: "tg://resolve?domain=appboxbot&start=271" },
+        { id: "minecraft", name: "Minecraft", tone: "lime", aliases: "майнкрафт", url: "tg://resolve?domain=appboxbot&start=271" },
         { id: "terraria", name: "Terraria", tone: "mint", aliases: "террария", url: "tg://resolve?domain=appboxbot&start=313" },
         { id: "gta-sa", name: "Grand Theft Auto: San Andreas", tone: "ink", aliases: "gta sa гта сан андреас", url: "tg://resolve?domain=appboxbot&start=451" },
         { id: "gta-3-definitive", name: "GTA III — Definitive Edition", aliases: "gta 3 гта 3", url: "tg://resolve?domain=appboxbot&start=428" },
@@ -110,7 +110,7 @@ const appBoxCatalog = {
         { id: "toca-neighborhood", name: "Toca Life: Neighborhood", url: "tg://resolve?domain=appboxbot&start=328" },
         { id: "the-sims-mobile", name: "The Sims Mobile", url: "tg://resolve?domain=appboxbot&start=329" },
         { id: "boom-beach", name: "Boom Beach", url: "tg://resolve?domain=appboxbot&start=335" },
-        { id: "clash-mini", name: "Clash Mini", description: "Supercell завершила разработку игры.", url: "tg://resolve?domain=appboxbot&start=340" },
+        { id: "clash-mini", name: "Clash Mini", url: "tg://resolve?domain=appboxbot&start=340" },
         { id: "this-is-the-police-2", name: "This Is The Police 2", url: "tg://resolve?domain=appboxbot&start=341" },
         { id: "beat-cop", name: "Beat Cop", url: "tg://resolve?domain=appboxbot&start=345" },
         { id: "bloons-td-6", name: "Bloons TD 6", url: "tg://resolve?domain=appboxbot&start=347" },
@@ -158,10 +158,10 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "social", name: "Социальные сети", description: "Общение и мессенджеры",
+      id: "social", name: "Социальные сети",
       icon: "chat", tone: "rose",
       apps: [
-        { id: "vk", name: "ВКонтакте", tone: "blue", aliases: "вк vk vkontakte", description: "Социальная сеть, сообщества и личные сообщения.", url: "tg://resolve?domain=appboxbot&start=829" },
+        { id: "vk", name: "ВКонтакте", tone: "blue", aliases: "вк vk vkontakte", url: "tg://resolve?domain=appboxbot&start=829" },
         { id: "instagram", name: "Instagram BH", tone: "rose", aliases: "инстаграм", url: "tg://resolve?domain=appboxbot&start=282" },
         { id: "dzen", name: "Дзен", aliases: "dzen", url: "tg://resolve?domain=appboxbot&start=837" },
         { id: "max", name: "MAX", aliases: "макс мессенджер", url: "tg://resolve?domain=appboxbot&start=816" },
@@ -175,10 +175,10 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "editors", name: "Редакторы", description: "Фото, видео и дизайн",
+      id: "editors", name: "Редакторы",
       icon: "edit", tone: "orange",
       apps: [
-        { id: "capcut", name: "CapCut Pro", tone: "ink", description: "Монтаж видео, титры и шаблоны.", url: "tg://resolve?domain=appboxbot&start=266" },
+        { id: "capcut", name: "CapCut Pro", tone: "ink", url: "tg://resolve?domain=appboxbot&start=266" },
         { id: "inshot", name: "InShot Pro", url: "tg://resolve?domain=appboxbot&start=276" },
         { id: "bazaart", name: "Bazaart", url: "itms-services://?action=download-manifest&url=https://pub-e8d927fc02f74c30bca97cda5ab7df0d.r2.dev/719363292/97f8eefd-da00-419d-bdf9-f5e43dbd9646.plist" },
         { id: "picsart", name: "PicsArt Gold", url: "tg://resolve?domain=appboxbot&start=260" },
@@ -199,23 +199,23 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "music", name: "Музыка", description: "Треки и плейлисты",
+      id: "music", name: "Музыка",
       icon: "music", tone: "sky",
       apps: [
-        { id: "spotify", name: "Spotify", tone: "lime", aliases: "спотифай", description: "Музыка, подкасты и плейлисты.", url: "tg://resolve?domain=appboxbot&start=268" },
+        { id: "spotify", name: "Spotify", tone: "lime", aliases: "спотифай", url: "tg://resolve?domain=appboxbot&start=268" },
         { id: "yandex-music", name: "Яндекс Музыка", tone: "yellow", aliases: "яндекс.музыка yandex music", url: "itms-services://?action=download-manifest&url=https://pub-f71f01453dca433b9adca7f194c5bcbe.r2.dev/719363292/70e71197-9bfd-42cc-8234-fc1bbf464ff4.plist" },
         { id: "soundcloud", name: "SoundCloud Plus", tone: "orange", url: "tg://resolve?domain=appboxbot&start=394" }
       ]
     },
     {
-      id: "vpn", name: "VPN", description: "VPN-приложения",
+      id: "vpn", name: "VPN",
       icon: "shield", tone: "slate",
       apps: [
         { id: "posh-vpn", name: "Posh VPN", lookup: false, url: "tg://resolve?domain=poshvpnbot&start=r_406647" }
       ]
     },
     {
-      id: "installers", name: "Установщики", description: "Установка приложений на iOS",
+      id: "installers", name: "Установщики",
       icon: "apps", tone: "blue",
       apps: [
         { id: "esign", name: "ESign", url: "https://esign.theappbox.ru" },
@@ -224,7 +224,7 @@ const appBoxCatalog = {
       ]
     },
     {
-      id: "certificates", name: "Сертификаты", description: "Сертификаты для подписи приложений",
+      id: "certificates", name: "Сертификаты",
       icon: "shield", tone: "slate",
       apps: [
         { id: "theappbox-io", name: "theappbox.io", url: "https://theappbox.io" },
