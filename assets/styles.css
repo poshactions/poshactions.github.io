@@ -402,6 +402,7 @@ button { cursor: pointer; }
 
 .app-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   margin: .25rem 0 0;
   padding: 0;
   overflow: hidden;
