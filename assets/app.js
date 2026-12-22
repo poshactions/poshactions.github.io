@@ -420,7 +420,7 @@
       {
         icon: "shield", tone: "violet", title: "Обычный сертификат",
         description: "Срок изготовления: 1-3 дня",
-        url: "https://t.me/appboxsignbot",
+        url: "tg://resolve?domain=appboxsignbot&start=pay",
         action: "Перейти к оплате | 799₽"
       },
       {
