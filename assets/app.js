@@ -426,19 +426,19 @@
       {
         icon: "phone", tone: "rose", title: "Моментальный сертификат",
         description: "Срок изготовления: 10-30 минут",
-        url: "https://t.me/appboxsignbot",
+        url: "tg://resolve?domain=appboxsignbot&start=pay",
         action: "Перейти к оплате | 1599₽"
       },
       {
         icon: "flask", tone: "sky", title: "Супермоментальный сертификат",
         description: "Срок изготовления: 5-10 минут",
-        url: "https://t.me/appboxsignbot",
+        url: "tg://resolve?domain=appboxsignbot&start=pay",
         action: "Перейти к оплате | 1899₽"
       },
       {
         icon: "apps", tone: "mint", title: "Парный сертификат",
         description: "Для себя и друга",
-        url: "https://t.me/appboxsignbot",
+        url: "tg://resolve?domain=appboxsignbot&start=pay",
         action: "Перейти к оплате | 1299₽"
       }
     ];
@@ -467,7 +467,7 @@
       steps.append(node("li", "", step));
     }
     home.append(steps,
-      link("https://t.me/appboxsignbot", "Приобрести сертификат", "button button-secondary"));
+      link("tg://resolve?domain=appboxsignbot&start=pay", "Приобрести сертификат", "button button-secondary"));
     page.append(home);
     main.append(page);
   }
