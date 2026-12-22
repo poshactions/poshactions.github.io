@@ -1,10 +1,10 @@
 // Веб-каталог App Box составлен по выгрузке webapp.
 // В поле url хранится ссылка из столбца Link.
 const appBoxCatalog = {
-  featured: ["sberbank", "t-bank", "alfa-bank", "vtb", "avito", "brawl-stars"],
+  featured: ["sberbank", "t-bank", "alfa-bank", "vtb", "avito", "max"],
   priority: [
     "sberbank", "t-bank", "avito", "rave", "brawl-stars", "spotify", "vk",
-    "vk-video", "capcut", "clash-royale", "minecraft", "tiktok", "yandex-pay"
+    "vk-video", "capcut", "max", "minecraft", "tiktok", "yandex-pay"
   ],
   categories: [
     {
